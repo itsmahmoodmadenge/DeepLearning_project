@@ -155,7 +155,7 @@ def module_a():
     for ax, col, title in zip(axes, ["energy_wh", "co2_g", "acc_per_wh"],
                               ["Training energy (Wh)", f"Training CO2e (g, grid {COUNTRY_ISO})",
                                "Accuracy points per Wh"]):
-        bars = ax.bar([LABEL[m] for m in order["model"]], order[col],
+        bars = ax.bar([LABEL[m].replace(" ", "\n", 1) for m in order["model"]], order[col],
                       color=[C[m] for m in order["model"]], width=0.6)
         ax.bar_label(bars, fmt="%.2f", fontsize=9, color=TEXT, padding=2)
         ax.set_title(title)

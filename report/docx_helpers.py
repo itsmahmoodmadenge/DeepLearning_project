@@ -1,4 +1,4 @@
-"""python-docx helpers for filling the course templates."""
+﻿"""python-docx helpers for filling the course templates."""
 import copy
 import re
 
@@ -14,7 +14,9 @@ class Writer:
 
     def __init__(self, doc, anchor, font="Times New Roman", body_pt=12, line=1.5,
                  indent=0.5, h1_pt=14, h2_pt=12, caption_pt=10, table_pt=10, width_in=6.5,
-                 heading_styles=("Heading 1", "Heading 2", "Heading 3"), justify=False):
+                 heading_styles=("Heading 1", "Heading 2", "Heading 3"), justify=False,
+                 no_heading_numbering=True):
+        self.no_heading_numbering = no_heading_numbering
         self.doc, self.anchor = doc, anchor
         self.font, self.body_pt, self.line, self.indent = font, body_pt, line, indent
         self.h1_pt, self.h2_pt, self.caption_pt, self.table_pt = h1_pt, h2_pt, caption_pt, table_pt
@@ -58,6 +60,13 @@ class Writer:
     def heading(self, text, level=1, center=False):
         p = self._new_par(self.heading_styles[level - 1])
         p.add_run(text)
+        if self.no_heading_numbering:          # template styles carry their own list numbering
+            numPr = OxmlElement("w:numPr")
+            numId = OxmlElement("w:numId"); numId.set(qn("w:val"), "0")
+            numPr.append(numId)
+            p._p.get_or_add_pPr().append(numPr)
+            p.paragraph_format.left_indent = Inches(0)
+            p.paragraph_format.first_line_indent = Inches(0)
         self._fmt(p, self.h1_pt if level == 1 else self.h2_pt, bold=True, color="000000")
         pf = p.paragraph_format
         pf.space_before, pf.space_after, pf.keep_with_next = Pt(12 if level == 1 else 8), Pt(6), True
@@ -82,7 +91,7 @@ class Writer:
     def bullets(self, items, size=None):
         for it in items:
             p = self._new_par()
-            self._add_runs(p, "•\t" + it, size or self.body_pt)
+            self._add_runs(p, "â€¢\t" + it, size or self.body_pt)
             pf = p.paragraph_format
             pf.left_indent, pf.first_line_indent = Inches(0.5), Inches(-0.25)
             pf.tab_stops.add_tab_stop(Inches(0.5))
@@ -140,9 +149,16 @@ class Writer:
                 cell = t.rows[i].cells[j]
                 cell.text = ""
                 self._add_runs(cell.paragraphs[0], str(v), size)
-        for row in t.rows:
+        last = len(t.rows) - 1
+        for ri, row in enumerate(t.rows):
+            trPr = row._tr.get_or_add_trPr()
+            cs = OxmlElement("w:cantSplit"); trPr.append(cs)
+            if ri == 0:
+                th = OxmlElement("w:tblHeader"); trPr.append(th)
             for j, cell in enumerate(row.cells):
                 for p in cell.paragraphs:
+                    # keep short tables on one page; long ones repeat the header row
+                    p.paragraph_format.keep_with_next = (ri < last and (last < 15 or ri == 0))
                     p.paragraph_format.space_after = Pt(0)
                     p.paragraph_format.line_spacing = 1.0
                     p.alignment = WD_ALIGN_PARAGRAPH.CENTER if j else WD_ALIGN_PARAGRAPH.LEFT

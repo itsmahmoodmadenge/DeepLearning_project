@@ -39,10 +39,39 @@ def chain(name, title, blocks, width=13):
     plt.close(fig)
 
 
-def main():
+def chain_rows(name, title, blocks, cols=4, width=7.0):
+    """Same chain wrapped onto rows (for a narrow column of the IEEE paper)."""
+    rows = (len(blocks) + cols - 1) // cols
+    bw, bh, gx, gy = (width - 0.2 - (cols - 1) * 0.35) / cols, 1.25, 0.35, 0.55
+    height = rows * bh + (rows - 1) * gy + 0.2
+    fig, ax = plt.subplots(figsize=(width, height + 0.35))
+    pos = []
+    for i, (text, kind) in enumerate(blocks):
+        r, c = divmod(i, cols)
+        x, y = 0.1 + c * (bw + gx), height - 0.1 - bh - r * (bh + gy)
+        box(ax, x, y, bw, bh, text, kind, fs=9)
+        pos.append((x, y))
+    for i in range(len(blocks) - 1):
+        (x0, y0), (x1, y1) = pos[i], pos[i + 1]
+        if abs(y0 - y1) < 1e-6:
+            arrow(ax, x0 + bw, y0 + bh / 2, x1, y1 + bh / 2)
+        else:                                   # wrap: down, left, down
+            ym = y0 - gy / 2
+            ax.plot([x0 + bw / 2, x0 + bw / 2, x1 + bw / 2], [y0, ym, ym], color=EDGE, lw=0.9)
+            arrow(ax, x1 + bw / 2, ym, x1 + bw / 2, y1 + bh)
+    ax.set_xlim(0, width)
+    ax.set_ylim(0, height)
+    ax.set_title(title, fontsize=10, color=TEXT, loc="left")
+    ax.axis("off")
+    fig.savefig(FIGURES_DIR / f"{name}_rows.png", dpi=220, bbox_inches="tight")
+    plt.close(fig)
+
+
+def main(fn=None):
+    chain = fn or globals()['chain']
     chain("fig_arch_baseline_cnn", "VGG-style CNN (baseline_cnn) - 551,914 parameters", [
         ("Input\n32x32x3", "in"),
-        ("Augment\nflip + shift", "aug"),
+        ("Augment\n(training only)\nflip + shift", "aug"),
         ("Block 1\n2x[Conv3x3-32\nBN, ReLU]\nMaxPool, Drop .2", "conv"),
         ("Block 2\n2x[Conv3x3-64\nBN, ReLU]\nMaxPool, Drop .3", "conv"),
         ("Block 3\n2x[Conv3x3-128\nBN, ReLU]\nMaxPool, Drop .4", "conv"),
@@ -52,7 +81,7 @@ def main():
     ])
     chain("fig_arch_light_cnn", "Lightweight depthwise-separable CNN (light_cnn) - 144,906 parameters", [
         ("Input\n32x32x3", "in"),
-        ("Augment\nflip + shift", "aug"),
+        ("Augment\n(training only)\nflip + shift", "aug"),
         ("Conv3x3-32\nBN, ReLU6", "conv"),
         ("DS block x2\n64 ch\n(stride 1, 2)", "conv"),
         ("DS block x2\n128 ch\n(stride 1, 2)", "conv"),
@@ -78,3 +107,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    main(chain_rows)
