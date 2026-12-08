@@ -1,0 +1,300 @@
+﻿device: gpu
+train/val/test: 45000 5000 10000
+
+=== mlp: 1,707,274 parameters ===
+Epoch 1/30
+  epoch 1: val_acc=0.3166 energy=0.073 Wh  CO2=0.040 g
+704/704 - 5s - loss: 2.0473 - accuracy: 0.2424 - val_loss: 1.8803 - val_accuracy: 0.3166 - 5s/epoch - 6ms/step
+Epoch 2/30
+  epoch 2: val_acc=0.3388 energy=0.052 Wh  CO2=0.028 g
+704/704 - 3s - loss: 1.9297 - accuracy: 0.2865 - val_loss: 1.8529 - val_accuracy: 0.3388 - 3s/epoch - 5ms/step
+Epoch 3/30
+  epoch 3: val_acc=0.3692 energy=0.054 Wh  CO2=0.029 g
+704/704 - 3s - loss: 1.8910 - accuracy: 0.3005 - val_loss: 1.8330 - val_accuracy: 0.3692 - 3s/epoch - 5ms/step
+Epoch 4/30
+  epoch 4: val_acc=0.3584 energy=0.052 Wh  CO2=0.028 g
+704/704 - 3s - loss: 1.8631 - accuracy: 0.3140 - val_loss: 1.8278 - val_accuracy: 0.3584 - 3s/epoch - 5ms/step
+Epoch 5/30
+  epoch 5: val_acc=0.3714 energy=0.050 Wh  CO2=0.027 g
+704/704 - 3s - loss: 1.8526 - accuracy: 0.3216 - val_loss: 1.7950 - val_accuracy: 0.3714 - 3s/epoch - 4ms/step
+Epoch 6/30
+  epoch 6: val_acc=0.3790 energy=0.054 Wh  CO2=0.029 g
+704/704 - 3s - loss: 1.8280 - accuracy: 0.3304 - val_loss: 1.7716 - val_accuracy: 0.3790 - 3s/epoch - 5ms/step
+Epoch 7/30
+  epoch 7: val_acc=0.3724 energy=0.051 Wh  CO2=0.028 g
+704/704 - 3s - loss: 1.8151 - accuracy: 0.3378 - val_loss: 1.7679 - val_accuracy: 0.3724 - 3s/epoch - 5ms/step
+Epoch 8/30
+  epoch 8: val_acc=0.3758 energy=0.053 Wh  CO2=0.029 g
+704/704 - 3s - loss: 1.8039 - accuracy: 0.3413 - val_loss: 1.7652 - val_accuracy: 0.3758 - 3s/epoch - 5ms/step
+Epoch 9/30
+  epoch 9: val_acc=0.3766 energy=0.051 Wh  CO2=0.028 g
+704/704 - 3s - loss: 1.7864 - accuracy: 0.3481 - val_loss: 1.7311 - val_accuracy: 0.3766 - 3s/epoch - 5ms/step
+Epoch 10/30
+  epoch 10: val_acc=0.3858 energy=0.050 Wh  CO2=0.027 g
+704/704 - 3s - loss: 1.7778 - accuracy: 0.3524 - val_loss: 1.7434 - val_accuracy: 0.3858 - 3s/epoch - 5ms/step
+Epoch 11/30
+  epoch 11: val_acc=0.3998 energy=0.054 Wh  CO2=0.029 g
+704/704 - 3s - loss: 1.7717 - accuracy: 0.3546 - val_loss: 1.7155 - val_accuracy: 0.3998 - 3s/epoch - 5ms/step
+Epoch 12/30
+  epoch 12: val_acc=0.3884 energy=0.053 Wh  CO2=0.029 g
+704/704 - 3s - loss: 1.7632 - accuracy: 0.3612 - val_loss: 1.7333 - val_accuracy: 0.3884 - 3s/epoch - 5ms/step
+Epoch 13/30
+  epoch 13: val_acc=0.3980 energy=0.050 Wh  CO2=0.027 g
+704/704 - 3s - loss: 1.7553 - accuracy: 0.3624 - val_loss: 1.7086 - val_accuracy: 0.3980 - 3s/epoch - 4ms/step
+Epoch 14/30
+  epoch 14: val_acc=0.4142 energy=0.052 Wh  CO2=0.029 g
+704/704 - 3s - loss: 1.7526 - accuracy: 0.3636 - val_loss: 1.7029 - val_accuracy: 0.4142 - 3s/epoch - 5ms/step
+Epoch 15/30
+  epoch 15: val_acc=0.4140 energy=0.052 Wh  CO2=0.028 g
+704/704 - 3s - loss: 1.7432 - accuracy: 0.3684 - val_loss: 1.7061 - val_accuracy: 0.4140 - 3s/epoch - 5ms/step
+Epoch 16/30
+  epoch 16: val_acc=0.4148 energy=0.053 Wh  CO2=0.029 g
+704/704 - 3s - loss: 1.7382 - accuracy: 0.3681 - val_loss: 1.6921 - val_accuracy: 0.4148 - 3s/epoch - 5ms/step
+Epoch 17/30
+  epoch 17: val_acc=0.4236 energy=0.052 Wh  CO2=0.028 g
+704/704 - 3s - loss: 1.7300 - accuracy: 0.3697 - val_loss: 1.6771 - val_accuracy: 0.4236 - 3s/epoch - 5ms/step
+Epoch 18/30
+  epoch 18: val_acc=0.4136 energy=0.054 Wh  CO2=0.029 g
+704/704 - 3s - loss: 1.7315 - accuracy: 0.3722 - val_loss: 1.6992 - val_accuracy: 0.4136 - 3s/epoch - 5ms/step
+Epoch 19/30
+  epoch 19: val_acc=0.4076 energy=0.050 Wh  CO2=0.027 g
+704/704 - 3s - loss: 1.7247 - accuracy: 0.3748 - val_loss: 1.7040 - val_accuracy: 0.4076 - 3s/epoch - 4ms/step
+Epoch 20/30
+  epoch 20: val_acc=0.3950 energy=0.052 Wh  CO2=0.028 g
+704/704 - 3s - loss: 1.7252 - accuracy: 0.3782 - val_loss: 1.7125 - val_accuracy: 0.3950 - 3s/epoch - 5ms/step
+Epoch 21/30
+  epoch 21: val_acc=0.3912 energy=0.052 Wh  CO2=0.028 g
+704/704 - 3s - loss: 1.7197 - accuracy: 0.3758 - val_loss: 1.7186 - val_accuracy: 0.3912 - 3s/epoch - 5ms/step
+Epoch 22/30
+  epoch 22: val_acc=0.3934 energy=0.053 Wh  CO2=0.029 g
+704/704 - 3s - loss: 1.7105 - accuracy: 0.3845 - val_loss: 1.6998 - val_accuracy: 0.3934 - 3s/epoch - 5ms/step
+Epoch 23/30
+  epoch 23: val_acc=0.4098 energy=0.052 Wh  CO2=0.028 g
+704/704 - 3s - loss: 1.7107 - accuracy: 0.3809 - val_loss: 1.6808 - val_accuracy: 0.4098 - 3s/epoch - 5ms/step
+Epoch 24/30
+  epoch 24: val_acc=0.4156 energy=0.050 Wh  CO2=0.027 g
+704/704 - 3s - loss: 1.7075 - accuracy: 0.3850 - val_loss: 1.6693 - val_accuracy: 0.4156 - 3s/epoch - 5ms/step
+Epoch 25/30
+  epoch 25: val_acc=0.4212 energy=0.055 Wh  CO2=0.030 g
+704/704 - 4s - loss: 1.7071 - accuracy: 0.3831 - val_loss: 1.6643 - val_accuracy: 0.4212 - 4s/epoch - 5ms/step
+Epoch 26/30
+  epoch 26: val_acc=0.4124 energy=0.053 Wh  CO2=0.029 g
+704/704 - 3s - loss: 1.7036 - accuracy: 0.3850 - val_loss: 1.6695 - val_accuracy: 0.4124 - 3s/epoch - 5ms/step
+Epoch 27/30
+  epoch 27: val_acc=0.4266 energy=0.051 Wh  CO2=0.028 g
+704/704 - 3s - loss: 1.6948 - accuracy: 0.3889 - val_loss: 1.6683 - val_accuracy: 0.4266 - 3s/epoch - 5ms/step
+Epoch 28/30
+  epoch 28: val_acc=0.4166 energy=0.052 Wh  CO2=0.028 g
+704/704 - 3s - loss: 1.6965 - accuracy: 0.3850 - val_loss: 1.6909 - val_accuracy: 0.4166 - 3s/epoch - 5ms/step
+Epoch 29/30
+  epoch 29: val_acc=0.4202 energy=0.053 Wh  CO2=0.029 g
+704/704 - 3s - loss: 1.6954 - accuracy: 0.3872 - val_loss: 1.6578 - val_accuracy: 0.4202 - 3s/epoch - 5ms/step
+Epoch 30/30
+  epoch 30: val_acc=0.4160 energy=0.052 Wh  CO2=0.028 g
+704/704 - 3s - loss: 1.6936 - accuracy: 0.3865 - val_loss: 1.6742 - val_accuracy: 0.4160 - 3s/epoch - 5ms/step
+--> mlp: test_acc=0.4170  energy=1.58 Wh  CO2=0.86 g
+
+=== baseline_cnn: 551,914 parameters ===
+Epoch 1/30
+I:\GreenDL\.venv-gpu\Scripts\python.exe : 2026-12-08 02:09:47.012201: E 
+tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error code: 2, command: '"ptxas.exe" 
+"--version"'
+At line:1 char:397
++ ... S="ignore"; I:\GreenDL\.venv-gpu\Scripts\python.exe -u module_a_train ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-08 02:0...e" "--version"':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-12-08 02:09:47.014785: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error 
+code: 2, command: '"ptxas.exe" "--version"'
+2026-12-08 02:09:47.021872: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error 
+code: 2, command: '"ptxas.exe" "C:\Users\Mahmood\AppData\Local\Temp\/tempfile-MOBANNAG-59e0-16904-662127bd8fba4" "-o" 
+"C:\Users\Mahmood\AppData\Local\Temp\/tempfile-MOBANNAG-59e0-16904-662127bd90c2b" "-arch=sm_75" "--warn-on-spills"'
+  epoch 1: val_acc=0.2764 energy=0.308 Wh  CO2=0.168 g
+704/704 - 13s - loss: 1.9572 - accuracy: 0.2507 - val_loss: 2.1560 - val_accuracy: 0.2764 - 13s/epoch - 19ms/step
+Epoch 2/30
+  epoch 2: val_acc=0.3200 energy=0.270 Wh  CO2=0.147 g
+704/704 - 11s - loss: 1.6493 - accuracy: 0.3620 - val_loss: 1.7100 - val_accuracy: 0.3200 - 11s/epoch - 15ms/step
+Epoch 3/30
+  epoch 3: val_acc=0.4832 energy=0.270 Wh  CO2=0.147 g
+704/704 - 11s - loss: 1.4923 - accuracy: 0.4372 - val_loss: 1.3691 - val_accuracy: 0.4832 - 11s/epoch - 15ms/step
+Epoch 4/30
+  epoch 4: val_acc=0.4012 energy=0.274 Wh  CO2=0.149 g
+704/704 - 11s - loss: 1.3503 - accuracy: 0.5065 - val_loss: 1.8644 - val_accuracy: 0.4012 - 11s/epoch - 15ms/step
+Epoch 5/30
+  epoch 5: val_acc=0.6486 energy=0.274 Wh  CO2=0.149 g
+704/704 - 11s - loss: 1.2452 - accuracy: 0.5532 - val_loss: 0.9560 - val_accuracy: 0.6486 - 11s/epoch - 15ms/step
+Epoch 6/30
+  epoch 6: val_acc=0.5870 energy=0.273 Wh  CO2=0.149 g
+704/704 - 11s - loss: 1.1546 - accuracy: 0.5901 - val_loss: 1.2815 - val_accuracy: 0.5870 - 11s/epoch - 15ms/step
+Epoch 7/30
+  epoch 7: val_acc=0.6990 energy=0.274 Wh  CO2=0.149 g
+704/704 - 11s - loss: 1.0831 - accuracy: 0.6212 - val_loss: 0.8310 - val_accuracy: 0.6990 - 11s/epoch - 15ms/step
+Epoch 8/30
+  epoch 8: val_acc=0.6630 energy=0.273 Wh  CO2=0.149 g
+704/704 - 10s - loss: 1.0343 - accuracy: 0.6420 - val_loss: 0.9270 - val_accuracy: 0.6630 - 10s/epoch - 15ms/step
+Epoch 9/30
+  epoch 9: val_acc=0.6872 energy=0.274 Wh  CO2=0.149 g
+704/704 - 11s - loss: 0.9830 - accuracy: 0.6612 - val_loss: 0.8806 - val_accuracy: 0.6872 - 11s/epoch - 15ms/step
+Epoch 10/30
+  epoch 10: val_acc=0.6802 energy=0.275 Wh  CO2=0.150 g
+704/704 - 11s - loss: 0.9367 - accuracy: 0.6790 - val_loss: 0.9197 - val_accuracy: 0.6802 - 11s/epoch - 15ms/step
+Epoch 11/30
+  epoch 11: val_acc=0.7470 energy=0.274 Wh  CO2=0.149 g
+704/704 - 10s - loss: 0.8916 - accuracy: 0.6965 - val_loss: 0.7171 - val_accuracy: 0.7470 - 10s/epoch - 15ms/step
+Epoch 12/30
+  epoch 12: val_acc=0.7556 energy=0.274 Wh  CO2=0.149 g
+704/704 - 10s - loss: 0.8531 - accuracy: 0.7138 - val_loss: 0.7173 - val_accuracy: 0.7556 - 10s/epoch - 15ms/step
+Epoch 13/30
+  epoch 13: val_acc=0.7706 energy=0.274 Wh  CO2=0.149 g
+704/704 - 11s - loss: 0.8119 - accuracy: 0.7295 - val_loss: 0.6585 - val_accuracy: 0.7706 - 11s/epoch - 15ms/step
+Epoch 14/30
+  epoch 14: val_acc=0.7740 energy=0.274 Wh  CO2=0.149 g
+704/704 - 11s - loss: 0.7901 - accuracy: 0.7347 - val_loss: 0.6637 - val_accuracy: 0.7740 - 11s/epoch - 15ms/step
+Epoch 15/30
+  epoch 15: val_acc=0.7604 energy=0.270 Wh  CO2=0.147 g
+704/704 - 10s - loss: 0.7489 - accuracy: 0.7512 - val_loss: 0.6855 - val_accuracy: 0.7604 - 10s/epoch - 15ms/step
+Epoch 16/30
+  epoch 16: val_acc=0.8004 energy=0.274 Wh  CO2=0.149 g
+704/704 - 11s - loss: 0.7296 - accuracy: 0.7592 - val_loss: 0.5877 - val_accuracy: 0.8004 - 11s/epoch - 15ms/step
+Epoch 17/30
+  epoch 17: val_acc=0.7340 energy=0.274 Wh  CO2=0.149 g
+704/704 - 11s - loss: 0.7011 - accuracy: 0.7711 - val_loss: 0.7876 - val_accuracy: 0.7340 - 11s/epoch - 15ms/step
+Epoch 18/30
+  epoch 18: val_acc=0.7548 energy=0.274 Wh  CO2=0.149 g
+704/704 - 10s - loss: 0.6823 - accuracy: 0.7759 - val_loss: 0.7247 - val_accuracy: 0.7548 - 10s/epoch - 15ms/step
+Epoch 19/30
+  epoch 19: val_acc=0.7670 energy=0.275 Wh  CO2=0.150 g
+704/704 - 11s - loss: 0.6574 - accuracy: 0.7821 - val_loss: 0.6812 - val_accuracy: 0.7670 - 11s/epoch - 15ms/step
+Epoch 20/30
+  epoch 20: val_acc=0.7898 energy=0.279 Wh  CO2=0.152 g
+704/704 - 11s - loss: 0.6451 - accuracy: 0.7858 - val_loss: 0.6199 - val_accuracy: 0.7898 - 11s/epoch - 15ms/step
+Epoch 21/30
+  epoch 21: val_acc=0.8214 energy=0.282 Wh  CO2=0.154 g
+704/704 - 11s - loss: 0.6297 - accuracy: 0.7930 - val_loss: 0.5502 - val_accuracy: 0.8214 - 11s/epoch - 16ms/step
+Epoch 22/30
+  epoch 22: val_acc=0.8038 energy=0.268 Wh  CO2=0.146 g
+704/704 - 10s - loss: 0.6173 - accuracy: 0.7990 - val_loss: 0.5822 - val_accuracy: 0.8038 - 10s/epoch - 15ms/step
+Epoch 23/30
+  epoch 23: val_acc=0.8352 energy=0.297 Wh  CO2=0.162 g
+704/704 - 12s - loss: 0.5999 - accuracy: 0.8035 - val_loss: 0.4902 - val_accuracy: 0.8352 - 12s/epoch - 17ms/step
+Epoch 24/30
+  epoch 24: val_acc=0.8272 energy=0.272 Wh  CO2=0.148 g
+704/704 - 11s - loss: 0.5836 - accuracy: 0.8083 - val_loss: 0.5156 - val_accuracy: 0.8272 - 11s/epoch - 15ms/step
+Epoch 25/30
+  epoch 25: val_acc=0.7914 energy=0.280 Wh  CO2=0.152 g
+704/704 - 11s - loss: 0.5740 - accuracy: 0.8095 - val_loss: 0.6462 - val_accuracy: 0.7914 - 11s/epoch - 16ms/step
+Epoch 26/30
+  epoch 26: val_acc=0.8334 energy=0.260 Wh  CO2=0.142 g
+704/704 - 10s - loss: 0.5612 - accuracy: 0.8152 - val_loss: 0.4824 - val_accuracy: 0.8334 - 10s/epoch - 14ms/step
+Epoch 27/30
+  epoch 27: val_acc=0.8332 energy=0.260 Wh  CO2=0.142 g
+704/704 - 10s - loss: 0.5592 - accuracy: 0.8159 - val_loss: 0.5009 - val_accuracy: 0.8332 - 10s/epoch - 14ms/step
+Epoch 28/30
+  epoch 28: val_acc=0.8280 energy=0.260 Wh  CO2=0.141 g
+704/704 - 10s - loss: 0.5470 - accuracy: 0.8198 - val_loss: 0.5319 - val_accuracy: 0.8280 - 10s/epoch - 14ms/step
+Epoch 29/30
+  epoch 29: val_acc=0.8348 energy=0.260 Wh  CO2=0.141 g
+704/704 - 10s - loss: 0.5337 - accuracy: 0.8243 - val_loss: 0.4786 - val_accuracy: 0.8348 - 10s/epoch - 14ms/step
+Epoch 30/30
+  epoch 30: val_acc=0.8570 energy=0.261 Wh  CO2=0.142 g
+704/704 - 10s - loss: 0.5338 - accuracy: 0.8235 - val_loss: 0.4346 - val_accuracy: 0.8570 - 10s/epoch - 14ms/step
+--> baseline_cnn: test_acc=0.8449  energy=8.21 Wh  CO2=4.47 g
+
+=== light_cnn: 144,906 parameters ===
+Epoch 1/30
+  epoch 1: val_acc=0.5270 energy=0.399 Wh  CO2=0.217 g
+704/704 - 17s - loss: 1.5328 - accuracy: 0.4383 - val_loss: 1.3167 - val_accuracy: 0.5270 - 17s/epoch - 24ms/step
+Epoch 2/30
+  epoch 2: val_acc=0.5576 energy=0.363 Wh  CO2=0.198 g
+704/704 - 14s - loss: 1.1582 - accuracy: 0.5840 - val_loss: 1.2635 - val_accuracy: 0.5576 - 14s/epoch - 20ms/step
+Epoch 3/30
+  epoch 3: val_acc=0.6638 energy=0.357 Wh  CO2=0.194 g
+704/704 - 14s - loss: 1.0063 - accuracy: 0.6422 - val_loss: 0.9359 - val_accuracy: 0.6638 - 14s/epoch - 20ms/step
+Epoch 4/30
+  epoch 4: val_acc=0.6212 energy=0.365 Wh  CO2=0.199 g
+704/704 - 15s - loss: 0.9163 - accuracy: 0.6758 - val_loss: 1.0772 - val_accuracy: 0.6212 - 15s/epoch - 21ms/step
+Epoch 5/30
+  epoch 5: val_acc=0.7038 energy=0.361 Wh  CO2=0.196 g
+704/704 - 14s - loss: 0.8403 - accuracy: 0.7024 - val_loss: 0.8315 - val_accuracy: 0.7038 - 14s/epoch - 20ms/step
+Epoch 6/30
+  epoch 6: val_acc=0.7160 energy=0.363 Wh  CO2=0.198 g
+704/704 - 14s - loss: 0.7815 - accuracy: 0.7264 - val_loss: 0.8199 - val_accuracy: 0.7160 - 14s/epoch - 20ms/step
+Epoch 7/30
+  epoch 7: val_acc=0.6938 energy=0.363 Wh  CO2=0.197 g
+704/704 - 14s - loss: 0.7364 - accuracy: 0.7429 - val_loss: 0.9080 - val_accuracy: 0.6938 - 14s/epoch - 20ms/step
+Epoch 8/30
+  epoch 8: val_acc=0.7240 energy=0.364 Wh  CO2=0.198 g
+704/704 - 14s - loss: 0.6910 - accuracy: 0.7591 - val_loss: 0.7784 - val_accuracy: 0.7240 - 14s/epoch - 21ms/step
+Epoch 9/30
+  epoch 9: val_acc=0.7776 energy=0.363 Wh  CO2=0.198 g
+704/704 - 14s - loss: 0.6550 - accuracy: 0.7724 - val_loss: 0.6353 - val_accuracy: 0.7776 - 14s/epoch - 20ms/step
+Epoch 10/30
+  epoch 10: val_acc=0.7138 energy=0.363 Wh  CO2=0.198 g
+704/704 - 14s - loss: 0.6260 - accuracy: 0.7837 - val_loss: 0.8350 - val_accuracy: 0.7138 - 14s/epoch - 20ms/step
+Epoch 11/30
+  epoch 11: val_acc=0.7538 energy=0.366 Wh  CO2=0.199 g
+704/704 - 15s - loss: 0.6018 - accuracy: 0.7906 - val_loss: 0.7501 - val_accuracy: 0.7538 - 15s/epoch - 21ms/step
+Epoch 12/30
+  epoch 12: val_acc=0.7502 energy=0.360 Wh  CO2=0.196 g
+704/704 - 14s - loss: 0.5770 - accuracy: 0.8019 - val_loss: 0.7219 - val_accuracy: 0.7502 - 14s/epoch - 20ms/step
+Epoch 13/30
+  epoch 13: val_acc=0.7788 energy=0.360 Wh  CO2=0.196 g
+704/704 - 14s - loss: 0.5620 - accuracy: 0.8050 - val_loss: 0.6518 - val_accuracy: 0.7788 - 14s/epoch - 20ms/step
+Epoch 14/30
+  epoch 14: val_acc=0.7478 energy=0.358 Wh  CO2=0.195 g
+704/704 - 14s - loss: 0.5444 - accuracy: 0.8123 - val_loss: 0.7379 - val_accuracy: 0.7478 - 14s/epoch - 20ms/step
+Epoch 15/30
+  epoch 15: val_acc=0.7798 energy=0.362 Wh  CO2=0.197 g
+704/704 - 14s - loss: 0.5220 - accuracy: 0.8166 - val_loss: 0.6554 - val_accuracy: 0.7798 - 14s/epoch - 20ms/step
+Epoch 16/30
+  epoch 16: val_acc=0.8028 energy=0.360 Wh  CO2=0.196 g
+704/704 - 14s - loss: 0.5149 - accuracy: 0.8233 - val_loss: 0.5713 - val_accuracy: 0.8028 - 14s/epoch - 20ms/step
+Epoch 17/30
+  epoch 17: val_acc=0.7902 energy=0.361 Wh  CO2=0.197 g
+704/704 - 14s - loss: 0.4974 - accuracy: 0.8272 - val_loss: 0.6276 - val_accuracy: 0.7902 - 14s/epoch - 20ms/step
+Epoch 18/30
+  epoch 18: val_acc=0.7478 energy=0.360 Wh  CO2=0.196 g
+704/704 - 14s - loss: 0.4866 - accuracy: 0.8338 - val_loss: 0.7426 - val_accuracy: 0.7478 - 14s/epoch - 20ms/step
+Epoch 19/30
+  epoch 19: val_acc=0.8162 energy=0.360 Wh  CO2=0.196 g
+704/704 - 14s - loss: 0.4756 - accuracy: 0.8362 - val_loss: 0.5464 - val_accuracy: 0.8162 - 14s/epoch - 20ms/step
+Epoch 20/30
+  epoch 20: val_acc=0.8200 energy=0.388 Wh  CO2=0.211 g
+704/704 - 16s - loss: 0.4636 - accuracy: 0.8389 - val_loss: 0.5260 - val_accuracy: 0.8200 - 16s/epoch - 22ms/step
+Epoch 21/30
+  epoch 21: val_acc=0.8114 energy=0.427 Wh  CO2=0.233 g
+704/704 - 18s - loss: 0.4567 - accuracy: 0.8414 - val_loss: 0.5491 - val_accuracy: 0.8114 - 18s/epoch - 25ms/step
+Epoch 22/30
+  epoch 22: val_acc=0.8314 energy=0.410 Wh  CO2=0.223 g
+704/704 - 17s - loss: 0.4457 - accuracy: 0.8476 - val_loss: 0.4882 - val_accuracy: 0.8314 - 17s/epoch - 24ms/step
+Epoch 23/30
+  epoch 23: val_acc=0.8144 energy=0.368 Wh  CO2=0.201 g
+704/704 - 15s - loss: 0.4381 - accuracy: 0.8500 - val_loss: 0.5325 - val_accuracy: 0.8144 - 15s/epoch - 21ms/step
+Epoch 24/30
+  epoch 24: val_acc=0.8098 energy=0.388 Wh  CO2=0.211 g
+704/704 - 16s - loss: 0.4282 - accuracy: 0.8534 - val_loss: 0.5696 - val_accuracy: 0.8098 - 16s/epoch - 22ms/step
+Epoch 25/30
+  epoch 25: val_acc=0.7918 energy=0.365 Wh  CO2=0.199 g
+704/704 - 15s - loss: 0.4228 - accuracy: 0.8537 - val_loss: 0.6232 - val_accuracy: 0.7918 - 15s/epoch - 21ms/step
+Epoch 26/30
+  epoch 26: val_acc=0.8300 energy=0.366 Wh  CO2=0.199 g
+704/704 - 14s - loss: 0.4054 - accuracy: 0.8588 - val_loss: 0.5236 - val_accuracy: 0.8300 - 14s/epoch - 21ms/step
+Epoch 27/30
+  epoch 27: val_acc=0.8366 energy=0.366 Wh  CO2=0.199 g
+704/704 - 15s - loss: 0.4024 - accuracy: 0.8587 - val_loss: 0.4940 - val_accuracy: 0.8366 - 15s/epoch - 21ms/step
+Epoch 28/30
+  epoch 28: val_acc=0.8402 energy=0.365 Wh  CO2=0.199 g
+704/704 - 14s - loss: 0.3940 - accuracy: 0.8632 - val_loss: 0.4683 - val_accuracy: 0.8402 - 14s/epoch - 20ms/step
+Epoch 29/30
+  epoch 29: val_acc=0.8362 energy=0.368 Wh  CO2=0.200 g
+704/704 - 15s - loss: 0.3914 - accuracy: 0.8644 - val_loss: 0.5040 - val_accuracy: 0.8362 - 15s/epoch - 21ms/step
+Epoch 30/30
+  epoch 30: val_acc=0.8168 energy=0.368 Wh  CO2=0.200 g
+704/704 - 15s - loss: 0.3814 - accuracy: 0.8671 - val_loss: 0.5503 - val_accuracy: 0.8168 - 15s/epoch - 21ms/step
+--> light_cnn: test_acc=0.8196  energy=11.09 Wh  CO2=6.04 g
+
+        model  params    macs_m   size_mb  gzip_size_mb  epochs  batch_size  train_time_s  train_energy_kwh  train_emissions_kg  cpu_energy_kwh  gpu_energy_kwh  ram_energy_kwh  avg_power_w  best_val_acc  test_acc  test_loss  eval_energy_kwh country device
+         mlp 1707274  1.706496 20.522168     13.082572      30          64    105.108346          0.001583            0.000862        0.000521        0.000784        0.000278    56.894067        0.4266    0.4170   1.667435         0.000011     OMN    gpu
+baseline_cnn  551914 38.896896  6.752824      5.956242      30          64    322.014485          0.008206            0.004468        0.001610        0.005713        0.000884    92.858544        0.8570    0.8449   0.464446         0.000049     OMN    gpu
+   light_cnn  144906 11.098624  1.955336      1.599509      30          64    445.070071          0.011086            0.006036        0.002232        0.007628        0.001225    90.487837        0.8402    0.8196   0.541210         0.000054     OMN    gpu

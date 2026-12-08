@@ -1,0 +1,6 @@
+# Demo app (deployment) - lightweight, no TensorFlow needed
+streamlit>=1.40
+numpy>=1.26
+pandas>=2.0
+pillow>=10.0
+ai-edge-litert>=1.2

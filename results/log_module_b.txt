@@ -1,0 +1,142 @@
+﻿
+=== pruning baseline_cnn_pruned50 ===
+Epoch 1/4
+I:\GreenDL\.venv-gpu\Scripts\python.exe : 2026-12-08 02:23:09.305724: E 
+tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error code: 2, command: '"ptxas.exe" 
+"--version"'
+At line:1 char:397
++ ... S="ignore"; I:\GreenDL\.venv-gpu\Scripts\python.exe -u module_b_optim ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-08 02:2...e" "--version"':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-12-08 02:23:09.308737: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error 
+code: 2, command: '"ptxas.exe" "--version"'
+2026-12-08 02:23:09.316008: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error 
+code: 2, command: '"ptxas.exe" "C:\Users\Mahmood\AppData\Local\Temp\/tempfile-MOBANNAG-7670-19748-66212abab0416" "-o" 
+"C:\Users\Mahmood\AppData\Local\Temp\/tempfile-MOBANNAG-7670-19748-66212abab1414" "-arch=sm_75" "--warn-on-spills"'
+704/704 - 16s - loss: 0.4846 - accuracy: 0.8394 - val_loss: 0.4273 - val_accuracy: 0.8570 - 16s/epoch - 23ms/step
+Epoch 2/4
+704/704 - 12s - loss: 0.5013 - accuracy: 0.8336 - val_loss: 0.4231 - val_accuracy: 0.8574 - 12s/epoch - 18ms/step
+Epoch 3/4
+704/704 - 12s - loss: 0.4926 - accuracy: 0.8354 - val_loss: 0.3897 - val_accuracy: 0.8688 - 12s/epoch - 18ms/step
+Epoch 4/4
+704/704 - 12s - loss: 0.4780 - accuracy: 0.8418 - val_loss: 0.3849 - val_accuracy: 0.8708 - 12s/epoch - 18ms/step
+--> baseline_cnn_pruned50: acc=0.8636 sparsity=49.88% energy=1.24 Wh
+
+=== pruning baseline_cnn_pruned75 ===
+Epoch 1/4
+WARNING:tensorflow:Callback method `on_train_batch_end` is slow compared to the batch time (batch time: 0.0152s vs 
+`on_train_batch_end` time: 0.0194s). Check your callbacks.
+704/704 - 14s - loss: 0.5026 - accuracy: 0.8327 - val_loss: 0.6607 - val_accuracy: 0.7856 - 14s/epoch - 20ms/step
+Epoch 2/4
+704/704 - 13s - loss: 0.6660 - accuracy: 0.7784 - val_loss: 0.5940 - val_accuracy: 0.8024 - 13s/epoch - 18ms/step
+Epoch 3/4
+704/704 - 12s - loss: 0.6804 - accuracy: 0.7726 - val_loss: 0.4782 - val_accuracy: 0.8406 - 12s/epoch - 18ms/step
+Epoch 4/4
+704/704 - 12s - loss: 0.6290 - accuracy: 0.7878 - val_loss: 0.4663 - val_accuracy: 0.8444 - 12s/epoch - 17ms/step
+--> baseline_cnn_pruned75: acc=0.8392 sparsity=74.83% energy=1.22 Wh
+
+=== pruning baseline_cnn_pruned90 ===
+Epoch 1/4
+WARNING:tensorflow:Callback method `on_train_batch_end` is slow compared to the batch time (batch time: 0.0192s vs 
+`on_train_batch_end` time: 0.0291s). Check your callbacks.
+704/704 - 14s - loss: 0.5402 - accuracy: 0.8200 - val_loss: 1.5094 - val_accuracy: 0.5360 - 14s/epoch - 20ms/step
+Epoch 2/4
+704/704 - 13s - loss: 1.0019 - accuracy: 0.6612 - val_loss: 1.1368 - val_accuracy: 0.6070 - 13s/epoch - 18ms/step
+Epoch 3/4
+704/704 - 13s - loss: 1.1930 - accuracy: 0.5902 - val_loss: 0.8472 - val_accuracy: 0.7052 - 13s/epoch - 18ms/step
+Epoch 4/4
+704/704 - 12s - loss: 1.0943 - accuracy: 0.6260 - val_loss: 0.7900 - val_accuracy: 0.7244 - 12s/epoch - 18ms/step
+--> baseline_cnn_pruned90: acc=0.7200 sparsity=89.79% energy=1.21 Wh
+
+=== pruning light_cnn_pruned50 ===
+Epoch 1/4
+WARNING:tensorflow:Callback method `on_train_batch_end` is slow compared to the batch time (batch time: 0.0107s vs 
+`on_train_batch_end` time: 0.0114s). Check your callbacks.
+704/704 - 21s - loss: 0.3573 - accuracy: 0.8750 - val_loss: 0.5206 - val_accuracy: 0.8194 - 21s/epoch - 30ms/step
+Epoch 2/4
+704/704 - 20s - loss: 0.4530 - accuracy: 0.8429 - val_loss: 0.5079 - val_accuracy: 0.8228 - 20s/epoch - 28ms/step
+Epoch 3/4
+704/704 - 20s - loss: 0.4686 - accuracy: 0.8362 - val_loss: 0.4541 - val_accuracy: 0.8404 - 20s/epoch - 29ms/step
+Epoch 4/4
+704/704 - 18s - loss: 0.4450 - accuracy: 0.8448 - val_loss: 0.4401 - val_accuracy: 0.8496 - 18s/epoch - 25ms/step
+--> light_cnn_pruned50: acc=0.8423 sparsity=49.08% energy=1.81 Wh
+
+=== pruning light_cnn_pruned75 ===
+Epoch 1/4
+WARNING:tensorflow:Callback method `on_train_batch_end` is slow compared to the batch time (batch time: 0.0132s vs 
+`on_train_batch_end` time: 0.0212s). Check your callbacks.
+704/704 - 20s - loss: 0.4368 - accuracy: 0.8475 - val_loss: 2.1932 - val_accuracy: 0.3910 - 20s/epoch - 28ms/step
+Epoch 2/4
+704/704 - 18s - loss: 1.1014 - accuracy: 0.6216 - val_loss: 2.3809 - val_accuracy: 0.3460 - 18s/epoch - 25ms/step
+Epoch 3/4
+704/704 - 18s - loss: 1.2800 - accuracy: 0.5509 - val_loss: 1.0769 - val_accuracy: 0.6222 - 18s/epoch - 25ms/step
+Epoch 4/4
+704/704 - 18s - loss: 1.1589 - accuracy: 0.5914 - val_loss: 1.0118 - val_accuracy: 0.6454 - 18s/epoch - 25ms/step
+--> light_cnn_pruned75: acc=0.6434 sparsity=73.61% energy=1.71 Wh
+
+=== pruning light_cnn_pruned90 ===
+Epoch 1/4
+WARNING:tensorflow:Callback method `on_train_batch_end` is slow compared to the batch time (batch time: 0.0163s vs 
+`on_train_batch_end` time: 0.0366s). Check your callbacks.
+704/704 - 20s - loss: 0.5845 - accuracy: 0.7976 - val_loss: 2.8761 - val_accuracy: 0.2068 - 20s/epoch - 28ms/step
+Epoch 2/4
+704/704 - 18s - loss: 1.9559 - accuracy: 0.3434 - val_loss: 2.5966 - val_accuracy: 0.1602 - 18s/epoch - 25ms/step
+Epoch 3/4
+704/704 - 17s - loss: 2.1180 - accuracy: 0.2379 - val_loss: 1.8953 - val_accuracy: 0.2942 - 17s/epoch - 25ms/step
+Epoch 4/4
+704/704 - 17s - loss: 1.9834 - accuracy: 0.2738 - val_loss: 1.8282 - val_accuracy: 0.3220 - 17s/epoch - 25ms/step
+--> light_cnn_pruned90: acc=0.3218 sparsity=88.33% energy=1.69 Wh
+baseline_cnn                 keras      acc=0.8449 size=6.75MB
+WARNING:absl:Found untraced functions such as _jit_compiled_convolution_op, _jit_compiled_convolution_op, 
+_jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op while saving (showing 5 of 
+6). These functions will not be directly callable after loading.
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+baseline_cnn                 tflite-fp32    acc=0.8449 size=2.208MB lat=1.768ms
+WARNING:absl:Found untraced functions such as _jit_compiled_convolution_op, _jit_compiled_convolution_op, 
+_jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op while saving (showing 5 of 
+6). These functions will not be directly callable after loading.
+baseline_cnn                 tflite-dynamic acc=0.8443 size=0.566MB lat=288.366ms
+WARNING:absl:Found untraced functions such as _jit_compiled_convolution_op, _jit_compiled_convolution_op, 
+_jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op while saving (showing 5 of 
+6). These functions will not be directly callable after loading.
+baseline_cnn                 tflite-fp16    acc=0.8450 size=1.109MB lat=1.675ms
+WARNING:absl:Found untraced functions such as _jit_compiled_convolution_op, _jit_compiled_convolution_op, 
+_jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op while saving (showing 5 of 
+6). These functions will not be directly callable after loading.
+fully_quantize: 0, inference_type: 6, input_inference_type: UINT8, output_inference_type: UINT8
+baseline_cnn                 tflite-int8    acc=0.8415 size=0.570MB lat=298.515ms
+light_cnn                    keras      acc=0.8196 size=1.95MB
+WARNING:absl:Found untraced functions such as _jit_compiled_convolution_op, _jit_compiled_convolution_op, 
+_jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op while saving (showing 5 of 
+13). These functions will not be directly callable after loading.
+light_cnn                    tflite-fp32    acc=0.8196 size=0.569MB lat=0.564ms
+WARNING:absl:Found untraced functions such as _jit_compiled_convolution_op, _jit_compiled_convolution_op, 
+_jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op while saving (showing 5 of 
+13). These functions will not be directly callable after loading.
+light_cnn                    tflite-dynamic acc=0.8199 size=0.178MB lat=72.518ms
+WARNING:absl:Found untraced functions such as _jit_compiled_convolution_op, _jit_compiled_convolution_op, 
+_jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op while saving (showing 5 of 
+13). These functions will not be directly callable after loading.
+light_cnn                    tflite-fp16    acc=0.8197 size=0.293MB lat=0.549ms
+WARNING:absl:Found untraced functions such as _jit_compiled_convolution_op, _jit_compiled_convolution_op, 
+_jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op while saving (showing 5 of 
+13). These functions will not be directly callable after loading.
+fully_quantize: 0, inference_type: 6, input_inference_type: UINT8, output_inference_type: UINT8
+light_cnn                    tflite-int8    acc=0.8184 size=0.194MB lat=81.591ms
+mlp                          keras      acc=0.4170 size=20.52MB
+mlp                          tflite-fp32    acc=0.4170 size=6.831MB lat=0.092ms
+mlp                          tflite-dynamic acc=0.4189 size=1.712MB lat=0.356ms
+mlp                          tflite-fp16    acc=0.4170 size=3.418MB lat=0.093ms
+fully_quantize: 0, inference_type: 6, input_inference_type: UINT8, output_inference_type: UINT8
+mlp                          tflite-int8    acc=0.4183 size=1.713MB lat=12.672ms
+baseline_cnn_pruned50        keras      acc=0.8636 size=6.75MB
+WARNING:absl:Found untraced functions such as _jit_compiled_convolution_op, _jit_compiled_convolution_op, 
+_jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op while saving (showing 5 of 
+6). These functions will not be directly callable after loading.
+baseline_cnn_pruned50        tflite-fp32    acc=0.8636 size=2.208MB lat=1.648ms
+WARNING:absl:Found untraced functions such as _jit_compiled_convolution_op, _jit_compiled_convolution_op, 
+_jit_compiled_convolution_op, _jit_compiled_convolution_op, _jit_compiled_convolution_op while saving (showing 5 of 
+6). These functions will not be directly callable after loading.
+fully_quantize: 0, inference_type: 6, input_inference_type: UINT8, output_inference_type: UINT8

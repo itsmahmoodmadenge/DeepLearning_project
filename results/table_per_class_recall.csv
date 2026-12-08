@@ -1,0 +1,11 @@
+class,recall
+airplane,0.795
+automobile,0.94
+bird,0.818
+cat,0.695
+deer,0.87
+dog,0.765
+frog,0.861
+horse,0.846
+ship,0.949
+truck,0.91

@@ -1,0 +1,8 @@
+﻿__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv*/
+# full Keras checkpoints are large; the deployable .tflite files are committed
+models/*.h5
+models/*.keras
+results/archive_first_cpu_run/*.keras

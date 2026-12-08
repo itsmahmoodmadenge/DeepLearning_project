@@ -1,0 +1,9 @@
+# Full pipeline (training, tracking, compression, analysis)
+tensorflow==2.21.0
+keras>=3.12
+codecarbon>=3.3
+numpy>=1.26
+pandas>=2.0
+matplotlib>=3.8
+pillow>=10.0
+streamlit>=1.40

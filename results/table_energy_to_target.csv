@@ -1,0 +1,10 @@
+model,target_val_acc,epoch,energy_wh
+baseline_cnn,0.5,5.0,1.3968767458756
+baseline_cnn,0.65,7.0,1.944485188737
+baseline_cnn,0.75,12.0,3.3132017714600006
+light_cnn,0.5,1.0,0.39859341236030005
+light_cnn,0.65,3.0,1.1181982333918998
+light_cnn,0.75,9.0,3.2967714144895
+mlp,0.5,,
+mlp,0.65,,
+mlp,0.75,,
